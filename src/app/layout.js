@@ -23,9 +23,9 @@ export const metadata = {
   description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
   icons: {
-    icon: "/workk.svg",
-    shortcut: "/workk.svg",
-    apple: "/workk.svg",
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
   },
 
   keywords: [
@@ -71,7 +71,7 @@ export const metadata = {
 
     images: [
       {
-        url: "/workk.svg",
+        url: "/icon.svg",
         width: 1200,
         height: 630,
         alt: "Alight Worklife",
@@ -84,7 +84,7 @@ export const metadata = {
     title: "upmc Alight Worklife: Benefits, 401(k) & Pay Login",
   description: "upmc Alight Worklife sign in — manage upmc Retirement Savings 401(k) contributions, health coverage, spending accounts, pay statements, and open enrollment.",
 
-    images: ["/workk.svg"],
+    images: ["/icon.svg"],
   },
 };
 export default function RootLayout({ children }) {

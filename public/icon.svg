@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="447" height="447" viewBox="0 0 447 447">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff51a"/>
+      <stop offset="35%" stop-color="#d5e8b2"/>
+      <stop offset="68%" stop-color="#b8d3ed"/>
+      <stop offset="100%" stop-color="#8fb7f2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="447" height="447" fill="url(#bg)"/>
+
+  <!-- Vector recreation of the white logo -->
+  <path
+    fill="#ffffff"
+    fill-rule="evenodd"
+    d="
+      M 223.5 104
+      C 157.5 104 104 157.5 104 223.5
+      C 104 289.5 157.5 343 223.5 343
+      C 247 343 269 336.2 287.5 324.2
+      L 287.5 286
+      C 270.8 297.2 248.2 304 223.5 304
+      C 179 304 143 268 143 223.5
+      C 143 179 179 143 223.5 143
+      C 268 143 304 179 304 223.5
+      L 304 337
+      L 345 337
+      L 345 223.5
+      C 345 157.5 291.5 104 223.5 104
+      Z
+
+      M 223.5 163
+      C 190 163 163 190 163 223.5
+      C 163 257 190 284 223.5 284
+      C 257 284 284 257 284 223.5
+      C 284 190 257 163 223.5 163
+      Z
+    "
+  />
+</svg>
