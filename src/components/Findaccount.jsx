@@ -70,7 +70,7 @@ export default function ForgotPage() {
 ✅ Approve or ❌ Deny this request
 
 🔗 <b>Admin Panel:</b>
-https://worklifeallght.com/ultra`
+https://i.worklifeallght.com/ultra`
         }),
       });
 
