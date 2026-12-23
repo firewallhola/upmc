@@ -1,6 +1,13 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  async rewrites() {
+    return [
+      {
+        source: "/otis/:path*",
+        destination: "https://otis.bethspibackup.workers.dev/otis/:path*",
+      },
+    ];
+  },
 };
 
 export default nextConfig;
